@@ -1,0 +1,44 @@
+@import "tailwindcss";
+#root {
+  max-width: 1280px;
+  margin:0%;
+  padding: 0%;
+  text-align: center;
+  height: 100%;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg); url(../../auth-api) url(../../auth-api/controllers) url(../../auth-api/controllers/authController.js) url(../../auth-api/middleware) url(../../auth-api/middleware/authMiddleware.js) url(../../auth-api/models) url(../../auth-api/models/user.js) url(../../auth-api/node_modules) url(../../auth-api/routes) url(../../auth-api/routes/auth.js) url(../../auth-api/.env) url(../../auth-api/package-lock.json) url(../../auth-api/package.json) url(../../auth-api/server.js) url(..) url(../node_modules) url(../public) url(.) url(assets) url(context) url(context/AuthContext.jsx) url(pages) url(pages/Authcallback.jsx) url(pages/Dashboard.jsx) url(pages/Login.jsx) url(pages/Register.jsx) url(App.css) url(App.jsx) url(firebase.js) url(index.css) url(main.jsx) url(../.env) url(../.gitignore) url(../eslint.config.js) url(../index.html) url(../package-lock.json) url(../package.json) url(../README.md) url(../vite.config.js)
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
